@@ -1,4 +1,6 @@
-![](https://miro.medium.com/v2/resize:fit:1280/0*ngAthWxOvKZHvsw9)### Digital Data Dangers: How Our Online Security is Threatened
+![](https://miro.medium.com/v2/resize:fit:500/0*ngAthWxOvKZHvsw9)
+### Digital Data Dangers: How Our Online Security is Threatened
+
 Our online data can be compromised in several ways, each posing significant risks to our privacy and security. Phishing attacks are a common method where cybercriminals use deceptive emails or websites to trick individuals into revealing personal information like passwords and credit card numbers. Malware, including viruses and ransomware, can infect devices through email attachments or downloads, stealing data or locking users out of their systems. Data breaches, where hackers infiltrate company databases, can expose sensitive information of millions of users. Weak passwords are another vulnerability, as simple or reused passwords make it easier for attackers to gain unauthorized access to accounts. Public Wi-Fi networks are often unsecured, allowing attackers to intercept data transmitted over these networks. Social engineering involves manipulating individuals into divulging confidential information through psychological tactics.
 
 ### Strengthening Your Digital Defenses: Essential Steps to Cybersecurity

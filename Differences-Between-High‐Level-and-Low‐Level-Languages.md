@@ -1,4 +1,7 @@
 ## Topic - Differences between High-Level and Low-Level Languages
+Josh Adams
+
+[Github](https://github.com/GitToSchool)
 
 ![images-1](https://github.com/user-attachments/assets/ecd5789d-5612-4d12-bb1d-d083491c45bc)
 ![images](https://github.com/user-attachments/assets/8de7cc0d-c6bf-4988-948c-db2f8ccbc41d)

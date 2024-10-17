@@ -5,7 +5,7 @@
 ### Here you will find a wiki page for each team member containing technical topics of their choice and the contents inside!
 
 
-[Ways Our Online Data Can Be Compromised, And How To Minimize The Damage](https://github.com/Amyk4474/Group-6-IT-115/wiki/Amy-Kaiser's-Page)
+[Ways Our Online Data Can Be Compromised, And How To Minimize The Damage](https://github.com/Amyk4474/Group-6-IT-115/wiki/Ways-Our-Online-Data-Can-Be-Compromised,-And-How-To-Minimize-The-Damage)
 
 [Differences between High-Level and Low-Level Languages](https://github.com/Amyk4474/Group-6-IT-115/wiki/Differences-Between-High%E2%80%90Level-and-Low%E2%80%90Level-Languages)
 

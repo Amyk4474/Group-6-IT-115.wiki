@@ -9,4 +9,4 @@
 
 [Renard Muff's Page](https://github.com/Amyk4474/Group-6-IT-115/wiki/Renard-Muff's-Page)
 
-[Thomas Arnone's Page](https://github.com/Amyk4474/Group-6-IT-115/wiki/Thomas-Arnone's-Page)
+[Degree, Certificate, or Self-Taught.. Which route to choose and why?](https://github.com/Amyk4474/Group-6-IT-115/wiki/Thomas-Arnone's-Page)

@@ -3,7 +3,7 @@
 ### Here you will find a wiki page for each team member containing technical topics of their choice and the contents inside!
 
 
-[Amy Kaiser's Page](https://github.com/Amyk4474/Group-6-IT-115/wiki/Amy-Kaiser's-Page)
+[Ways Our Online Data Can Be Compromised, And How To Minimize The Damage](https://github.com/Amyk4474/Group-6-IT-115/wiki/Amy-Kaiser's-Page)
 
 [Josh Adams' Page](https://github.com/Amyk4474/Group-6-IT-115/wiki/Josh-Adams'-Page)
 

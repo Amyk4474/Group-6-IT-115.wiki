@@ -7,7 +7,7 @@
 
 [Ways Our Online Data Can Be Compromised, And How To Minimize The Damage](https://github.com/Amyk4474/Group-6-IT-115/wiki/Amy-Kaiser's-Page)
 
-[Differences between High-Level and Low-Level Languages](https://github.com/Amyk4474/Group-6-IT-115/wiki/Josh-Adams'-Page)
+[Differences between High-Level and Low-Level Languages](https://github.com/Amyk4474/Group-6-IT-115/wiki/Differences-Between-High%E2%80%90Level-and-Low%E2%80%90Level-Languages)
 
 [Renard Muff's Page](https://github.com/Amyk4474/Group-6-IT-115/wiki/Renard-Muff's-Page)
 

@@ -1,5 +1,7 @@
 **# Welcome to Group 6 of Fall IT115's Wiki!**
 
+### Table of Contents
+
 ### Here you will find a wiki page for each team member containing technical topics of their choice and the contents inside!
 
 
